@@ -2,5 +2,5 @@ streamlit
 pandas
 plotly
 requests
-sqlite3-binary
 kaleido
+
